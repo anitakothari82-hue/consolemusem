@@ -1,0 +1,33 @@
+*{box-sizing: border-box;
+
+}
+body{
+
+    margin: 0;
+    font-family:'Lucida Grande',;
+    background-color: midnightblue;
+    color: cornsilk;
+}
+
+.nintendo{
+    display:flex;
+    flex-wrap: wrap;
+}
+
+.one{
+    flex: 25%;
+    padding: 0 4px;
+}
+
+
+.one img{
+ width:100%;
+ margin-top: 10px;
+}
+
+@media screen and (max-width : 576px){
+   .one{
+    flex: 100%;
+    padding: 0 4px;
+} 
+}
